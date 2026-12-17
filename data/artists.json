@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nova-lumen",
+    "name": "Nova Lumen",
+    "genres": ["dream pop", "synthwave", "ambient"],
+    "bio": "Glow-in-the-dark hooks and salt-air synths from a two-piece who record after sunset.",
+    "cover": {
+      "variant": "arcade",
+      "from": "#FF8A5B",
+      "via": "#D6428F",
+      "to": "#3B1C6B"
+    }
+  },
+  {
+    "id": "paper-satellites",
+    "name": "The Paper Satellites",
+    "genres": ["electronic", "indie pop"],
+    "bio": "Tiny drum machines, paper-cut melodies, and a soft spot for hopeful science fiction.",
+    "cover": {
+      "variant": "orbit",
+      "from": "#43D9C6",
+      "via": "#2778D9",
+      "to": "#14224F"
+    }
+  },
+  {
+    "id": "mira-sol",
+    "name": "Mira Sol",
+    "genres": ["neo-soul", "r&b", "soul"],
+    "bio": "Warm keys and unhurried vocals for golden hour, brewed slowly in a one-room studio.",
+    "cover": {
+      "variant": "tide",
+      "from": "#FFC15E",
+      "via": "#E0663A",
+      "to": "#4A1F32"
+    }
+  },
+  {
+    "id": "atlas-june",
+    "name": "Atlas June",
+    "genres": ["indie folk", "americana", "folk"],
+    "bio": "Front-porch fingerpicking and wide-open choruses for long roads and longer evenings.",
+    "cover": {
+      "variant": "bloom",
+      "from": "#B9D66B",
+      "via": "#3E9B6C",
+      "to": "#173B40"
+    }
+  }
+]

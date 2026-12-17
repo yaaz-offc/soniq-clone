@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pixel-sunrise",
+    "title": "Pixel Sunrise",
+    "albumId": "afterglow-arcade",
+    "artistId": "nova-lumen",
+    "trackNumber": 1,
+    "duration": 24,
+    "audioSrc": "/audio/aurora-drift.wav"
+  },
+  {
+    "id": "neon-carousel",
+    "title": "Neon Carousel",
+    "albumId": "afterglow-arcade",
+    "artistId": "nova-lumen",
+    "trackNumber": 2,
+    "duration": 28,
+    "audioSrc": "/audio/neon-carousel.wav"
+  },
+  {
+    "id": "last-token",
+    "title": "Last Token",
+    "albumId": "afterglow-arcade",
+    "artistId": "nova-lumen",
+    "trackNumber": 3,
+    "duration": 34,
+    "audioSrc": "/audio/velvet-static.wav"
+  },
+  {
+    "id": "afterglow-radio",
+    "title": "Afterglow Radio",
+    "albumId": "afterglow-arcade",
+    "artistId": "nova-lumen",
+    "trackNumber": 4,
+    "duration": 34,
+    "audioSrc": "/audio/velvet-static.wav"
+  },
+  {
+    "id": "paper-lanterns",
+    "title": "Paper Lanterns",
+    "albumId": "postcards-from-orbit",
+    "artistId": "paper-satellites",
+    "trackNumber": 1,
+    "duration": 30,
+    "audioSrc": "/audio/paper-lanterns.wav"
+  },
+  {
+    "id": "low-gravity",
+    "title": "Low Gravity",
+    "albumId": "postcards-from-orbit",
+    "artistId": "paper-satellites",
+    "trackNumber": 2,
+    "duration": 28,
+    "audioSrc": "/audio/neon-carousel.wav"
+  },
+  {
+    "id": "satellite-heart",
+    "title": "Satellite Heart",
+    "albumId": "postcards-from-orbit",
+    "artistId": "paper-satellites",
+    "trackNumber": 3,
+    "duration": 30,
+    "audioSrc": "/audio/paper-lanterns.wav"
+  },
+  {
+    "id": "return-address",
+    "title": "Return Address",
+    "albumId": "postcards-from-orbit",
+    "artistId": "paper-satellites",
+    "trackNumber": 4,
+    "duration": 32,
+    "audioSrc": "/audio/slow-tide.wav"
+  },
+  {
+    "id": "velvet-static",
+    "title": "Velvet Static",
+    "albumId": "velvet-static",
+    "artistId": "mira-sol",
+    "trackNumber": 1,
+    "duration": 34,
+    "audioSrc": "/audio/velvet-static.wav"
+  },
+  {
+    "id": "slow-tide",
+    "title": "Slow Tide",
+    "albumId": "velvet-static",
+    "artistId": "mira-sol",
+    "trackNumber": 2,
+    "duration": 32,
+    "audioSrc": "/audio/slow-tide.wav"
+  },
+  {
+    "id": "copper-moon",
+    "title": "Copper Moon",
+    "albumId": "velvet-static",
+    "artistId": "mira-sol",
+    "trackNumber": 3,
+    "duration": 30,
+    "audioSrc": "/audio/paper-lanterns.wav"
+  },
+  {
+    "id": "soft-focus",
+    "title": "Soft Focus",
+    "albumId": "velvet-static",
+    "artistId": "mira-sol",
+    "trackNumber": 4,
+    "duration": 24,
+    "audioSrc": "/audio/aurora-drift.wav"
+  },
+  {
+    "id": "glasshouse-morning",
+    "title": "Glasshouse Morning",
+    "albumId": "wildflower-frequency",
+    "artistId": "atlas-june",
+    "trackNumber": 1,
+    "duration": 36,
+    "audioSrc": "/audio/porchlight.wav"
+  },
+  {
+    "id": "cedar-and-smoke",
+    "title": "Cedar and Smoke",
+    "albumId": "wildflower-frequency",
+    "artistId": "atlas-june",
+    "trackNumber": 2,
+    "duration": 36,
+    "audioSrc": "/audio/porchlight.wav"
+  },
+  {
+    "id": "porchlight-waltz",
+    "title": "Porchlight Waltz",
+    "albumId": "wildflower-frequency",
+    "artistId": "atlas-june",
+    "trackNumber": 3,
+    "duration": 30,
+    "audioSrc": "/audio/paper-lanterns.wav"
+  },
+  {
+    "id": "sunday-detour",
+    "title": "Sunday Detour",
+    "albumId": "wildflower-frequency",
+    "artistId": "atlas-june",
+    "trackNumber": 4,
+    "duration": 24,
+    "audioSrc": "/audio/aurora-drift.wav"
+  }
+]

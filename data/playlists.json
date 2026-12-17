@@ -1,0 +1,85 @@
+[
+  {
+    "id": "signal-sessions",
+    "title": "Signal Sessions",
+    "description": "Dream pop, soft static, and slow-burning synths for the in-between hours.",
+    "owner": "Soniq Editorial",
+    "tags": ["dream pop", "electronic", "late night", "focus"],
+    "trackIds": [
+      "pixel-sunrise",
+      "paper-lanterns",
+      "velvet-static",
+      "soft-focus",
+      "low-gravity",
+      "copper-moon"
+    ],
+    "cover": {
+      "variant": "prism",
+      "from": "#2E6BFF",
+      "via": "#7C4DFF",
+      "to": "#1B0F4A"
+    }
+  },
+  {
+    "id": "slow-sunday",
+    "title": "Slow Sunday",
+    "description": "A gentle start: warm keys, unhurried strings, and nowhere in particular to be.",
+    "owner": "Soniq Editorial",
+    "tags": ["morning", "soul", "folk", "slow"],
+    "trackIds": [
+      "glasshouse-morning",
+      "slow-tide",
+      "porchlight-waltz",
+      "cedar-and-smoke",
+      "copper-moon"
+    ],
+    "cover": {
+      "variant": "bloom",
+      "from": "#F7C96B",
+      "via": "#E8875A",
+      "to": "#5A2A4A"
+    }
+  },
+  {
+    "id": "after-hours-radio",
+    "title": "After Hours Radio",
+    "description": "Neon-lit synth pop and after-dark electronics. Keep the volume low and the lights lower.",
+    "owner": "Soniq Late Shift",
+    "tags": ["late night", "synthwave", "electronic", "dream pop"],
+    "trackIds": [
+      "neon-carousel",
+      "afterglow-radio",
+      "last-token",
+      "low-gravity",
+      "velvet-static",
+      "sunday-detour"
+    ],
+    "cover": {
+      "variant": "lantern",
+      "from": "#FF6FA8",
+      "via": "#6C4BFF",
+      "to": "#101744"
+    }
+  },
+  {
+    "id": "open-road-mixtape",
+    "title": "Open Road Mixtape",
+    "description": "Windows down, map away, and a soundtrack for every scenic detour.",
+    "owner": "Soniq Road Trip Club",
+    "tags": ["road trip", "indie folk", "americana", "indie"],
+    "trackIds": [
+      "sunday-detour",
+      "cedar-and-smoke",
+      "porchlight-waltz",
+      "return-address",
+      "paper-lanterns",
+      "glasshouse-morning"
+    ],
+    "cover": {
+      "variant": "wave",
+      "from": "#48C6B5",
+      "via": "#F2A65A",
+      "to": "#1D3B53"
+    }
+  }
+]

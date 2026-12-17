@@ -1,0 +1,58 @@
+[
+  {
+    "id": "afterglow-arcade",
+    "title": "Afterglow Arcade",
+    "artistId": "nova-lumen",
+    "year": 2026,
+    "genres": ["dream pop", "synthwave", "ambient"],
+    "description": "Sun-faded synths and late-night arcade glow, built for the long way home.",
+    "cover": {
+      "variant": "arcade",
+      "from": "#FF8A5B",
+      "via": "#D6428F",
+      "to": "#3B1C6B"
+    }
+  },
+  {
+    "id": "postcards-from-orbit",
+    "title": "Postcards from Orbit",
+    "artistId": "paper-satellites",
+    "year": 2026,
+    "genres": ["electronic", "indie pop"],
+    "description": "Six bright transmissions sent home from a friendly little satellite.",
+    "cover": {
+      "variant": "orbit",
+      "from": "#43D9C6",
+      "via": "#2778D9",
+      "to": "#14224F"
+    }
+  },
+  {
+    "id": "velvet-static",
+    "title": "Velvet Static",
+    "artistId": "mira-sol",
+    "year": 2025,
+    "genres": ["neo-soul", "r&b", "soul"],
+    "description": "Slow-burning soul with soft edges, copper light, and a radio left on between stations.",
+    "cover": {
+      "variant": "tide",
+      "from": "#FFC15E",
+      "via": "#E0663A",
+      "to": "#4A1F32"
+    }
+  },
+  {
+    "id": "wildflower-frequency",
+    "title": "Wildflower Frequency",
+    "artistId": "atlas-june",
+    "year": 2026,
+    "genres": ["indie folk", "americana", "folk"],
+    "description": "Porch songs, open windows, and a dial tuned to whatever is blooming outside.",
+    "cover": {
+      "variant": "bloom",
+      "from": "#B9D66B",
+      "via": "#3E9B6C",
+      "to": "#173B40"
+    }
+  }
+]
