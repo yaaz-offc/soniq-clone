@@ -6,6 +6,8 @@ Soniq is a design-and-engineering exercise: browse a small original catalog, sea
 
 > Soniq is an independent demo. It is not affiliated with or endorsed by Spotify, and it contains no Spotify assets, logos, or catalog data. The UI follows familiar music-app patterns, but all branding, copy, cover art, and audio are original to this project.
 
+**Live demo:** https://soniq-clone.vercel.app/
+
 ## Screenshots
 
 All screenshots were captured from the production build (`next build` + `next start`) in Chromium at **1440×900** and **390×844**. The small “Freebuff” pill at the top-left of each screenshot is the preview host overlay, not part of the app; the host also overlays it slightly over the Soniq wordmark on mobile.
@@ -130,6 +132,12 @@ npm run generate:audio   # writes six WAV loops into public/audio/
 ```
 
 The generated WAV files are already included in `public/audio/`, so audio generation is optional.
+
+## Deployment
+
+Soniq is deployed on Vercel as a static Next.js build with no environment variables. Vercel detects Next.js from `package.json`. The default build command is `npm run build` and the default install command is `npm install`.
+
+Every push to `main` redeploys the live site at https://soniq-clone.vercel.app/. GitHub Actions runs the same typecheck and production build on each push and pull request (`.github/workflows/ci.yml`).
 
 ## Tech stack
 
